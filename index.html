@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carding Vault Style UI</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #070314, #120926);
+            color: #ffffff;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+        h1 {
+            color: #00ffcc;
+            text-shadow: 0 0 10px rgba(0, 255, 204, 0.6);
+            font-size: 32px;
+            margin-top: 40px;
+            letter-spacing: 2px;
+        }
+        .status-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+        }
+        .circle {
+            border: 2px solid #00ff66;
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 12px rgba(0, 255, 102, 0.4);
+            color: #00ff66;
+            font-size: 11px;
+            font-weight: bold;
+        }
+        .counter-box {
+            border: 2px solid #00bcff;
+            background: rgba(0, 188, 255, 0.05);
+            border-radius: 20px;
+            padding: 12px 25px;
+            display: inline-block;
+            box-shadow: 0 0 15px rgba(0, 188, 255, 0.3);
+            color: #00bcff;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+        .qr-section {
+            margin: 25px auto;
+            max-width: 250px;
+        }
+        .qr-section p {
+            color: #00ffcc;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .qr-image {
+            width: 200px;
+            height: 200px;
+            border: 2px solid #00ffcc;
+            box-shadow: 0 0 15px rgba(0, 255, 204, 0.5);
+            border-radius: 10px;
+        }
+        .btn {
+            background: transparent;
+            border: 2px solid #ffcc00;
+            color: #ffffff;
+            padding: 15px 40px;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: bold;
+            box-shadow: 0 0 15px rgba(255, 204, 0, 0.3);
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>✦ CARDING VAULT ✦</h1>
+    
+    <div class="status-container">
+        <div class="circle">256-BIT<br>SSL</div>
+        <div class="circle" style="color: #00ff66; border-color: #00ff66;">✓<br>VERIFIED</div>
+        <div class="circle" style="color: #ffcc00; border-color: #ffcc00;">★<br>3.1</div>
+    </div>
+
+    <div class="counter-box">
+        TODAY'S VISITORS: <span id="visitor-count">1,060</span>
+    </div>
+
+    <!-- TARIKA 1: Scan To Pay Option -->
+    <!-- Apne QR screenshot ka naam 'myqr.jpg' rakh kar save karein -->
+    <div class="qr-section">
+        <p>Scan QR to Pay:</p>
+        <img src="myqr.jpg" alt="UPI QR Code" class="qr-image">
+    </div>
+
+    <br>
+
+    <!-- TARIKA 2: Click to Open UPI Apps -->
+    <!-- 'yourname@paytm' ki jagah apni real UPI ID daal dein. Baaki '&pn=' jaisa hai waisa hi rehne dein -->
+    <a href="upi://pay?pa=6289430251@upi&pn=cc%20store&cu=INR" class="btn">
+        💳 CLICK TO PAY WITH UPI APP
+    </a>
+
+</body>
+</html>
